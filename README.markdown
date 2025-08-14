@@ -1,8 +1,11 @@
 # Huffman Coding File Compressor
 
-A professional file compression and decompression tool built using Huffman Coding with a Streamlit-based user interface. This tool provides efficient, lossless compression for text files and a user-friendly interface for both technical and non-technical users.
+A professional file compression and decompression tool built using **Huffman Coding** with a **Streamlit**-based user interface.  
+This tool provides efficient, lossless compression for text files and a user-friendly interface for both technical and non-technical users.
 
-## Features
+---
+
+## 🚀 Features
 
 - **Lossless Compression**: Utilizes Huffman Coding for optimal prefix-free encoding.
 - **User-Friendly Interface**: Streamlit UI with file upload/download and real-time compression metrics.
@@ -10,85 +13,92 @@ A professional file compression and decompression tool built using Huffman Codin
 - **Support for Text Files**: Handles text file compression and decompression.
 - **Error Handling**: Robust handling of empty files and invalid inputs.
 
-## Prerequisites
+---
 
-- Python 3.8 or higher
+## 📋 Prerequisites
+
+- Python **3.8 or higher**
 - Required Python packages (listed in `requirements.txt`)
 
-## Installation
+---
 
-1. Clone the repository:
-   ```bash
-   git clone <repository-url>
-   cd huffman-coding-compressor
-   ```
+## ⚙️ Installation
 
-2. Create a virtual environment (optional but recommended):
-   ```bash
-   python -m venv venv
-   source venv/bin/activate  # On Windows: venv\Scripts\activate
-   ```
+Clone the repository:
 
-3. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
+```bash
+git clone <repository-url>
+cd huffman-coding-compressor
 
-## Usage
+Create a virtual environment (optional but recommended):
 
-1. Run the Streamlit application:
-   ```bash
-   streamlit run huffman_coding.py
-   ```
+bash
+Copy
+Edit
+python -m venv venv
+# Mac/Linux
+source venv/bin/activate
+# Windows
+venv\Scripts\activate
+Install dependencies:
 
-2. Access the application in your browser (typically at `http://localhost:8501`).
+bash
+Copy
+Edit
+pip install -r requirements.txt
+▶ Usage
+Run the Streamlit application:
 
-3. **Compression**:
-   - Select "Compress" from the operation menu.
-   - Upload a text file.
-   - Click "Compress File" to generate a compressed `.bin` file and a `.pkl` codes file.
-   - Download both files for later decompression.
+bash
+Copy
+Edit
+streamlit run huffman_coding.py
+Then open your browser at http://localhost:8501.
 
-4. **Decompression**:
-   - Select "Decompress" from the operation menu.
-   - Upload the compressed `.bin` file and the corresponding `.pkl` codes file.
-   - Click "Decompress File" to generate the original text file.
-   - Download the decompressed file.
+📦 Compression
+Select "Compress" from the operation menu.
 
-## Project Structure
+Upload a text file.
 
-- `huffman_coding.py`: Main application with Huffman Coding logic and Streamlit UI.
-- `requirements.txt`: Lists required Python packages.
-- `README.md`: Project documentation (this file).
+Click "Compress File" to generate:
 
-## How It Works
+.bin compressed file
 
-The tool implements Huffman Coding, a lossless compression algorithm that:
-1. Builds a frequency table of characters in the input text.
-2. Constructs a Huffman Tree using a priority queue for optimal encoding.
-3. Generates prefix-free codes for each character.
-4. Compresses the input into a binary format and saves the code dictionary.
-5. Decompresses using the saved codes to reconstruct the original file.
+.pkl codes file
 
-## Limitations
+Download both files for later decompression.
 
-- Currently supports text files only.
-- Large files may require significant memory due to in-memory compression.
-- Both compressed file and codes file are required for decompression.
+🔓 Decompression
+Select "Decompress" from the operation menu.
 
-## Contributing
+Upload the .bin file and the .pkl codes file.
 
-Contributions are welcome! Please:
-1. Fork the repository.
-2. Create a feature branch (`git checkout -b feature/YourFeature`).
-3. Commit your changes (`git commit -m 'Add YourFeature'`).
-4. Push to the branch (`git push origin feature/YourFeature`).
-5. Open a pull request.
+Click "Decompress File" to restore the original file.
 
-## License
+Download the decompressed file.
 
-This project is licensed under the MIT License.
+📂 Project Structure
+bash
+Copy
+Edit
+huffman_coding.py       # Main application with Huffman Coding logic and Streamlit UI
+requirements.txt        # Required Python packages
+README.md               # Project documentation
+🧠 How It Works
+Builds a frequency table of characters in the input text.
 
-## Contact
+Constructs a Huffman Tree using a priority queue.
 
-For issues or inquiries, please open an issue on the repository or contact the maintainer.
+Generates prefix-free codes for each character.
+
+Compresses the input into binary format and stores the code dictionary.
+
+Decompresses using the saved codes to reconstruct the original file.
+
+⚠ Limitations
+Supports text files only.
+
+Large files may require significant memory due to in-memory compression.
+
+Both the compressed file and the codes file are required for decompression.
+
